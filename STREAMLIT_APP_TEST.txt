@@ -1,0 +1,8 @@
+# Streamlit interface preparation checks
+
+- app.py, predict.py, train_model.py, and ai_assistant.py passed Python syntax compilation.
+- The bundled saved model loaded successfully in the current environment.
+- A raw applicant DataFrame was passed to the saved pipeline successfully.
+- The sample prediction was Rejected; model scores were Approved 24.18% and Rejected 75.82%.
+- Streamlit is not installed in the current execution environment, so a live browser session was not launched here. Install it with `pip install -r requirements.txt` before running `streamlit run app.py`.
+- The OpenAI API call was not tested because no API key was provided.
