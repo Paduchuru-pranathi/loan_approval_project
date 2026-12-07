@@ -1,0 +1,14 @@
+Rows: 24000 (train 19200, test 4800)
+Accuracy: 0.9660
+Balanced accuracy: 0.9654
+Accuracy without text: 0.9950
+Text share of feature importance: 2.5%
+
+              precision    recall  f1-score   support
+
+    Approved       0.85      0.96      0.90       787
+    Rejected       0.99      0.97      0.98      4013
+
+    accuracy                           0.97      4800
+   macro avg       0.92      0.97      0.94      4800
+weighted avg       0.97      0.97      0.97      4800
