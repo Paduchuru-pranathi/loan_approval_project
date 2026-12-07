@@ -52,19 +52,3 @@ OPENAI_MODEL=gpt-4o-mini
 ```
 
 Without a key the app works normally; only the AI section is hidden. When deploying on Streamlit Cloud, add these values under the app's **Secrets** instead of committing them.
-
-## Project Structure
-
-```
-├── app.py                        # Streamlit web app
-├── explain.py                    # Plain-language reasons for each prediction
-├── train_model.py                # Training and evaluation
-├── predict.py                    # Command-line prediction
-├── ai_assistant.py               # Command-line AI assistant
-├── loan_approval_pipeline.pkl    # Saved model pipeline
-├── loan_data.csv                 # Dataset
-├── loan_project.ipynb            # Notebook workflow
-├── model_report.txt              # Latest evaluation output
-├── requirements.txt
-└── .env.example
-```
